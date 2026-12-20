@@ -14,9 +14,9 @@
 const RBA_DATA = {
   meta: {
     // Update this whenever you add or change a decision (YYYY-MM-DD).
-    lastUpdated: "2026-09-21",
+    lastUpdated: "2026-12-20",
     // Next scheduled RBA decision announcement (for the "awaiting update" note).
-    nextMeetingDate: "2026-09-29",
+    nextMeetingDate: "2027-02-09",
     // First meeting at which a vote split was published. Markers start here.
     voteRecordStart: "2025-07-08",
     cashRateSource: "https://www.rba.gov.au/statistics/cash-rate/"
@@ -142,6 +142,36 @@ const RBA_DATA = {
       votes_against: 0,
       source_url: "https://www.rba.gov.au/media-releases/2026/mr-26-19.html",
       minutes_url: "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-08-11.html"
+    },
+    {
+      meeting_date: "2026-09-29",
+      decision_type: "hike",
+      change_bps: 25,
+      cash_rate_pct: 4.60,
+      votes_for: 9,
+      votes_against: 0,
+      source_url: "https://www.rba.gov.au/media-releases/2026/mr-26-27.html",
+      minutes_url: "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-09-29.html"
+    },
+    {
+      meeting_date: "2026-11-03",
+      decision_type: "hike",
+      change_bps: 25,
+      cash_rate_pct: 4.85,
+      votes_for: 6,
+      votes_against: 3,
+      dissent_note: "The three members in the minority preferred to leave the cash rate unchanged at 4.60%.",
+      source_url: "https://www.rba.gov.au/media-releases/2026/mr-26-30.html",
+      minutes_url: "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-11-03.html"
+    },
+    {
+      meeting_date: "2026-12-08",
+      decision_type: "hold",
+      change_bps: 0,
+      cash_rate_pct: 4.85,
+      votes_for: 9,
+      votes_against: 0,
+      source_url: "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
     }
   ],
 
@@ -172,7 +202,9 @@ const RBA_DATA = {
     { date: "2025-08-13", cash_rate_pct: 3.60 },
     { date: "2026-02-04", cash_rate_pct: 3.85 },
     { date: "2026-03-18", cash_rate_pct: 4.10 },
-    { date: "2026-05-06", cash_rate_pct: 4.35 }
+    { date: "2026-05-06", cash_rate_pct: 4.35 },
+    { date: "2026-09-30", cash_rate_pct: 4.60 },
+    { date: "2026-11-04", cash_rate_pct: 4.85 }
   ],
 
   /*
